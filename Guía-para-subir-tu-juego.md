@@ -43,7 +43,7 @@ Y dentro un ejecutable **.exe** y un archivo **thumb.png** de 512x512 (recomenda
 
 2. El nombre de la carpeta debe ser el nombre del juego y el mismo debe tener solamente caracteres alfanuméricos.
 
-3. Los juegos **NO** deben tener menú. Deben iniciar directamente la partida. **Si** está permitido crear un SPLASH introductorio de duración máxima 1 segundo. El mismo puede contener el nombre del juego, el nombre de los creadores o alguna directiva del gameplay. Buscamos mantener la continuidad de las partidas y la dinámica.
+3. Los juegos **NO** deben tener menú. Deben iniciar directamente la partida. **Sí** está permitido crear un SPLASH introductorio de duración máxima 1 segundo. El mismo puede contener el nombre del juego, el nombre de los creadores o alguna directiva del gameplay. Buscamos mantener la continuidad de las partidas y la dinámica.
 
 4. Los juegos deben tener una dificultad incremental (en lo posible). Por el momento, no es necesario puntaje. La app va a tomar el tiempo entre partida y partida y cuando el jugador se quede sin vidas, ese tiempo será su puntaje.
 
