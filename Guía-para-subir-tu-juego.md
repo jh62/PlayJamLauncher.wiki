@@ -37,13 +37,20 @@ Una carpeta contenedora
 
 ![explorer_ujT7Mr8Luh](https://user-images.githubusercontent.com/22467336/176122179-90a6709c-b0da-47bd-a680-cd512922df3f.png)
 
-Y dentro un ejecutable **.exe** y un archivo **thumb.png** de 512x512
+Y dentro un ejecutable **.exe** y un archivo **thumb.png** de 512x512 (recomendado). Es opcional, pero también recomendado, agregar a ese thumbnail los nombres de los desarrolladores o cualquier información relevante que se desee comunicar al público.
 
 ![explorer_tt08vqGSPY](https://user-images.githubusercontent.com/22467336/176121750-876c76f5-7082-476b-a516-b3279de8da3e.png)
 
 2. El nombre de la carpeta debe ser el nombre del juego y el mismo debe tener solamente caracteres alfanuméricos.
 
-3. Los juegos **NO** deben tener menú. Deben iniciar directamente la partida. **SI** esta permitido crear un SPLASH introductorio de duración máxima 1 segundo. El mismo puede contener el nombre del juego, el nombre de los creadores o alguna directiva del gameplay. Buscamos mantener la continuidad de las partidas y la dinámica.
+3. Los juegos **NO** deben tener menú. Deben iniciar directamente la partida. **Si** está permitido crear un SPLASH introductorio de duración máxima 1 segundo. El mismo puede contener el nombre del juego, el nombre de los creadores o alguna directiva del gameplay. Buscamos mantener la continuidad de las partidas y la dinámica.
 
 4. Los juegos deben tener una dificultad incremental (en lo posible). Por el momento, no es necesario puntaje. La app va a tomar el tiempo entre partida y partida y cuando el jugador se quede sin vidas, ese tiempo será su puntaje.
+
 5. Cuando el jugador pierde, la aplicación debe enviar un exit code (1). Caso contrario (0). Esto es importante para comunicar al launcher de vuelta como finalizó esa partida y poder sumar puntos, restar vidas, etc.
+
+6. Los juegos deben ser 2D **exclusivamente** y deben estar preparados para jugarse con 1 palanca de direcciones y 2 botones solamente.
+ 
+7. Los juegos deben finalizar al pulsar la tecla ESC **inmediatamente** (exit code [0]).
+
+8. Los juegos deben apuntar a partidas rápidas. Sugerimos que no duren más de 2 minutos.
