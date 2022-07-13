@@ -1,4 +1,3 @@
 Play Jam Launcher
 
-![playjam_logo](https://user-images.githubusercontent.com/22467336/176134045-a991c7d3-c398-4a34-8337-4fb6106f0d98.png)
-
+![logo 1](https://user-images.githubusercontent.com/22467336/178700869-8fa488db-5eb0-46e5-9776-9c521cb17454.jpg)
