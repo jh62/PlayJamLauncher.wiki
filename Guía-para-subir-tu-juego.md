@@ -7,7 +7,7 @@ La siguiente guía tiene como finalidad proporcionar un estándar a la hora de a
 
 ## OVERVIEW
 
-![Godot_v3 4 4-stable_win64_FubidCPyRA](https://user-images.githubusercontent.com/22467336/176115577-6f66bb6c-df0d-413c-b87c-d6b5836ca9e9.gif)
+![image](https://user-images.githubusercontent.com/22467336/178687091-640a91f9-7163-4a7a-ae7d-f825fdcfbfae.png)
 
 El objetivo del launcher es agrupar todos los juegos desarrollados bajo una misma interfaz de fácil manejo y que nos permita configurar los métodos de ejecución de cada uno.
 
@@ -17,7 +17,7 @@ Su uso será exclusivamente para los eventos de la **Play Jam** y lo que queremo
 
 Los **desarrolladores de juegos solo necesitan descargar el launcher** (release version) y ejecutarlo. La primera vez saldrá un error en pantalla indicando que no hay juegos:
 
-![Play_Jam_Launcher_P5hSboAFlz](https://user-images.githubusercontent.com/22467336/176120037-19d89909-5bb9-407a-b676-9d6df8c256fd.png)
+![image](https://user-images.githubusercontent.com/22467336/178687251-e403195f-01a5-4674-a3a0-e04a7c1590c8.png)
 
 En ese momento, el subdirectorio **.games** será creado. Ahí mismo se colocan todos los juegos que se desean ejecutar desde el launcher.
 
@@ -47,7 +47,15 @@ Y dentro un ejecutable **.exe** y un archivo **thumb.png** de 512x512 (recomenda
 
 4. Los juegos deben tener una dificultad incremental (en lo posible). Por el momento, no es necesario puntaje. La app va a tomar el tiempo entre partida y partida y cuando el jugador se quede sin vidas, ese tiempo será su puntaje.
 
-5. Cuando el jugador pierde, la aplicación debe enviar un exit code (1). Caso contrario (0). Esto es importante para comunicar al launcher de vuelta como finalizó esa partida y poder sumar puntos, restar vidas, etc.
+5. Este detalle es el **más importante**: la aplicación debe usar un **exit code (1)** para indicar que el jugador gano la partida, **exit code (2)** para indicar que perdio y **exit code (0)** para cualquier otro caso.
+
+![image](https://user-images.githubusercontent.com/22467336/178686036-e0f008ff-0a7c-4ce1-b53b-a9e06034d2d6.png)
+
+Como se puede ver en el siguiente código, el launcher toma el tiempo desde que el juego se ejecuta hasta que termina y dependiendo el EXIT CODE, suma el tiempo como puntaje, resta vidas o vuelve a la pantalla principal:
+
+![image](https://user-images.githubusercontent.com/22467336/178686481-cddb14de-4a84-431f-9a32-5aa5e187f4a9.png)
+
+Los juegos **NO es necesario que sumen puntaje** para el jugador, a menos que sea _exclusivamente parte del gameplay_ en si. Mantener los puntos es trabajo del launcher.
 
 6. Los juegos deben ser 2D **exclusivamente** y deben estar preparados para jugarse con 1 palanca de direcciones y 2 botones solamente.
  
