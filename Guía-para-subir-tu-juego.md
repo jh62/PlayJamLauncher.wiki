@@ -49,7 +49,7 @@ Y dentro un ejecutable **.exe** y un archivo **thumb.png** de 512x512 (recomenda
 
 ![image](https://user-images.githubusercontent.com/22467336/179860967-98d9669d-47c7-4a52-8826-30e207ae7b6b.png)
 
-* EXIT CODE 0: es el default para cualquier situación no prevista.
+* EXIT CODE 0: es el código de salida 
 * EXIT CODE 1: indica que el jugador ganó la partida y se le debe de sumar puntos.
 * EXIT CODE 2: indica que el jugador perdió la partida y se le debe restar una vida.
 
