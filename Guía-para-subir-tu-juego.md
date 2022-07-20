@@ -55,7 +55,7 @@ Y dentro un ejecutable **.exe** y un archivo **thumb.png** de 512x512 (recomenda
 
 6. Los juegos deben ser 2D **exclusivamente** y deben estar preparados para jugarse con 1 palanca de direcciones y 2 botones solamente:
 
-![image](https://user-images.githubusercontent.com/22467336/179871475-7773162e-f6a1-4d80-b642-47f50c5c314b.png)
+![image](https://user-images.githubusercontent.com/22467336/179871535-c75bef74-059a-4bc8-b41a-0228f6ab310c.png)
 
 _(modelo real del joystick que usaremos)_
  
