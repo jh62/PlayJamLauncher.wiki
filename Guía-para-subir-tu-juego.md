@@ -34,21 +34,21 @@ Una carpeta contenedora
 
 ![explorer_ujT7Mr8Luh](https://user-images.githubusercontent.com/22467336/176122179-90a6709c-b0da-47bd-a680-cd512922df3f.png)
 
-Y dentro un ejecutable **.exe** y un archivo **cover.png** de 512x512 (recomendado). Es opcional, pero también recomendado, agregar a ese thumbnail los nombres de los desarrolladores o cualquier información relevante que se desee comunicar al público.
+Y dentro un ejecutable **.exe** y un archivo **cover.png** de 512x512 (mínimo recomendado).
 
 ![image](https://user-images.githubusercontent.com/22467336/180123111-37c78946-c61a-4261-82fe-5baa78540c6b.png)
 
-2. El nombre de la carpeta debe ser el nombre del juego y el mismo debe tener solamente caracteres alfanuméricos.
+2. El nombre de la carpeta debe ser el nombre del juego y el mismo debe tener solamente caracteres alfanuméricos (sin espacios).
 
-3. Los juegos **NO** deben tener menú. Deben iniciar directamente la partida. **Sí** está permitido crear un SPLASH introductorio de 3 segundos (aproximadamente). El mismo puede contener el nombre del juego, el nombre de los creadores o alguna directiva del gameplay. Buscamos mantener la continuidad de las partidas y la dinámica.
+3. Los juegos **NO** deben tener menú. Deben iniciar directamente la partida. **Sí** está permitido crear un SPLASH introductorio de 3 segundos (aproximadamente). El mismo puede contener el nombre del juego, el nombre de los creadores o alguna directiva del gameplay. Buscamos mantener la continuidad de las partidas y la dinámica _(para una referencia, usá los juegos que vienen con el launcher)_.
 
-4. Los juegos deben tener una dificultad incremental (en lo posible). No es necesario puntaje. El launcher mismo se encargará de sumar puntos o restar vidas, dependiendo de como finalice la partida de cada juego.
+4. Los juegos deben tener una dificultad incremental (en lo posible). No es necesario puntaje. El launcher mismo se encargará de sumar puntos o restar vidas, dependiendo de como finalice la partida.
 
-5. Este detalle es el **más importante**: la aplicación debe usar un **exit code** específico para indicar al launcher si el jugador ganó, perdió o si hubo un error inesperado. Los exit codes son los siguientes:
+5. Este detalle es el **más importante**: la aplicación debe emplear un **exit code** específico para indicar al launcher si el jugador ganó, perdió o si hubo un error inesperado. Los exit codes son los siguientes:
 
 ![image](https://user-images.githubusercontent.com/22467336/179860967-98d9669d-47c7-4a52-8826-30e207ae7b6b.png)
 
-* EXIT CODE 0: es el código de salida 
+* EXIT CODE 0: es el código de salida por defecto para cualquier situación no contemplada por el resto.
 * EXIT CODE 1: indica que el jugador ganó la partida y se le debe de sumar puntos.
 * EXIT CODE 2: indica que el jugador perdió la partida y se le debe restar una vida.
 
