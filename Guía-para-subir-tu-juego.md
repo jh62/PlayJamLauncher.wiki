@@ -2,8 +2,7 @@
 La siguiente guía tiene como finalidad proporcionar un estándar a la hora de añadir un juego a la biblioteca del launcher.
 
 1. [El Launcher](#launcher)
-2. [Funcionamiento](#funcionamiento)
-3. [Convenciones](#convenciones)
+2. [Convenciones](#convenciones)
 
 ## OVERVIEW
 
