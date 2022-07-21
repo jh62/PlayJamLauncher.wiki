@@ -35,9 +35,9 @@ Una carpeta contenedora
 
 ![explorer_ujT7Mr8Luh](https://user-images.githubusercontent.com/22467336/176122179-90a6709c-b0da-47bd-a680-cd512922df3f.png)
 
-Y dentro un ejecutable **.exe** y un archivo **thumb.png** de 512x512 (recomendado). Es opcional, pero también recomendado, agregar a ese thumbnail los nombres de los desarrolladores o cualquier información relevante que se desee comunicar al público.
+Y dentro un ejecutable **.exe** y un archivo **cover.png** de 512x512 (recomendado). Es opcional, pero también recomendado, agregar a ese thumbnail los nombres de los desarrolladores o cualquier información relevante que se desee comunicar al público.
 
-![explorer_tt08vqGSPY](https://user-images.githubusercontent.com/22467336/176121750-876c76f5-7082-476b-a516-b3279de8da3e.png)
+![image](https://user-images.githubusercontent.com/22467336/180123111-37c78946-c61a-4261-82fe-5baa78540c6b.png)
 
 2. El nombre de la carpeta debe ser el nombre del juego y el mismo debe tener solamente caracteres alfanuméricos.
 
