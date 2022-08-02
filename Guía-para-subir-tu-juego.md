@@ -1,8 +1,10 @@
 
 La siguiente guía tiene como finalidad proporcionar un estándar a la hora de añadir un juego a la biblioteca del launcher.
 
+1. [Overview](#overview)
 1. [El Launcher](#launcher)
 2. [Convenciones](#convenciones)
+3. [Contribuir](#contribuir)
 
 ## OVERVIEW
 
@@ -64,7 +66,7 @@ _(modelo real del joystick que usaremos)_
 
 9. Los juegos deben estar en ESPAÑOL.
 
-## COMO UTILIZAR EL REPOSITORIO
+## CONTRIBUIR
 
 Todos los juegos deben ser subidos a la carpeta _.games_ a traves de un _pull request_.
 
