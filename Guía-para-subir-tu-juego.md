@@ -61,3 +61,9 @@ _(modelo real del joystick que usaremos)_
 7. Los juegos deben finalizar al pulsar la tecla ESC **inmediatamente** con un **EXIT CODE 0**.
 
 8. Los juegos deben apuntar a partidas rápidas. Sugerimos que no duren más de 2 minutos. Hay juegos incluidos con la descarga del launcher a modo de demostración.
+
+9. Los juegos deben estar en ESPAÑOL.
+
+# COMO UTILIZAR EL REPOSITORIO
+
+Todos los juegos deben ser subidos a la carpeta _.games_ a traves de un _pull request_.
