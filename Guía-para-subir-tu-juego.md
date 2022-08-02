@@ -64,6 +64,8 @@ _(modelo real del joystick que usaremos)_
 
 9. Los juegos deben estar en ESPAÑOL.
 
-# COMO UTILIZAR EL REPOSITORIO
+## COMO UTILIZAR EL REPOSITORIO
 
 Todos los juegos deben ser subidos a la carpeta _.games_ a traves de un _pull request_.
+
+Para probar tus juegos antes de subirlos al repositorio, podes bajarte la version _release_ del launcher.
