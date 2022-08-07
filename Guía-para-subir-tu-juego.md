@@ -44,9 +44,9 @@ Y dentro un ejecutable **.exe** y un archivo **cover.png** de 512x512 (mínimo r
 
 3. Los juegos **NO** deben tener menú. Deben iniciar directamente la partida. **Sí** está permitido crear un SPLASH introductorio de 3 segundos (aproximadamente). El mismo puede contener el nombre del juego, el nombre de los creadores o alguna directiva del gameplay. Buscamos mantener la continuidad de las partidas y la dinámica _(para una referencia, usá los juegos que vienen con el launcher)_.
 
-4. Los juegos deben tener una dificultad incremental (en lo posible). No es necesario puntaje. El launcher mismo se encargará de sumar puntos o restar vidas, dependiendo de como finalice la partida.
+4. Los juegos deben poder ganarse o perder. No es necesario puntaje (solo si es parte del gameplay), ya que el launcher se encargará de sumar puntos o restar vidas, dependiendo de como termine la partida (el siguiente punto aclara como).
 
-5. Este detalle es el **más importante**: la aplicación debe emplear un **exit code** específico para indicar al launcher si el jugador ganó, perdió o si hubo un error inesperado. Los exit codes son los siguientes:
+5. La aplicación debe emplear un **exit code** específico para indicar al launcher si el jugador ganó, perdió o si hubo otro motivo para finalizar la partida. Los exit codes son los siguientes:
 
 ![image](https://user-images.githubusercontent.com/22467336/179860967-98d9669d-47c7-4a52-8826-30e207ae7b6b.png)
 
@@ -54,17 +54,21 @@ Y dentro un ejecutable **.exe** y un archivo **cover.png** de 512x512 (mínimo r
 * EXIT CODE 1: indica que el jugador ganó la partida y se le debe de sumar puntos.
 * EXIT CODE 2: indica que el jugador perdió la partida y se le debe restar una vida.
 
-6. Los juegos deben ser 2D **exclusivamente** y deben estar preparados para jugarse con 1 palanca de direcciones y 2 botones solamente:
+6. Los controles deben estar mapeados a Joystick, con los siguientes botones:
+
+![image](https://user-images.githubusercontent.com/22467336/183313078-afdb9c5b-1a5a-4fd2-9792-c04cfaf1dda7.png)
+
+7. Los juegos deben ser 2D **exclusivamente** y deben estar preparados para jugarse con 1 palanca de direcciones y 2 botones solamente:
 
 ![image](https://user-images.githubusercontent.com/22467336/179871535-c75bef74-059a-4bc8-b41a-0228f6ab310c.png)
 
 _(modelo real del joystick que usaremos)_
  
-7. Los juegos deben finalizar al pulsar la tecla ESC **inmediatamente** con un **EXIT CODE 0**.
+8. Los juegos deben finalizar al pulsar la tecla ESC **inmediatamente** con un **EXIT CODE 0**.
 
-8. Los juegos deben apuntar a partidas rápidas. Sugerimos que no duren más de 2 minutos. Hay juegos incluidos con la descarga del launcher a modo de demostración.
+9. Los juegos deben apuntar a partidas rápidas. Sugerimos que no duren más de 2 minutos. Hay juegos incluidos con la descarga del launcher a modo de demostración.
 
-9. Los juegos deben estar en ESPAÑOL.
+10. Los juegos deben estar en ESPAÑOL.
 
 ## CONTRIBUIR
 
