@@ -56,7 +56,15 @@ Y dentro un ejecutable **.exe** y un archivo **cover.png** de 512x512 (mínimo r
 
 6. Los controles deben estar mapeados a Joystick, con los siguientes botones:
 
-![image](https://user-images.githubusercontent.com/22467336/183313078-afdb9c5b-1a5a-4fd2-9792-c04cfaf1dda7.png)
+![image](https://user-images.githubusercontent.com/22467336/183586189-96984084-eb75-4b50-901b-10f51edeb5ca.png)
+
+Los botones serian:
+
+* Boton X de Dualshock / XBOX A / Nintendo B
+* Boton Triángulo de Dualshock / XBOX Y / Nintendo X
+* Flechas direccionales (los sticks no, ya que el arcade utiliza un joystick USB con D-pad solamente.)
+
+Sería recomendable mapear también teclas, como alternativa, en caso de algún imprevisto.
 
 7. Los juegos deben ser 2D **exclusivamente** y deben estar preparados para jugarse con 1 palanca de direcciones y 2 botones solamente:
 
